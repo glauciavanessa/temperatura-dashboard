@@ -1,0 +1,21 @@
+# Arquivos e pastas do R
+.Rhistory
+.RData
+.Rproj.user
+
+# Pastas do Windows / arquivos de sistema
+Thumbs.db
+desktop.ini
+
+# Pastas do OneDrive (se quiser evitar subir backups)
+~$*
+
+# Arquivos temporários
+*.tmp
+*.log
+
+# VSCode
+.vscode/
+
+# Pasta graficos se quiser ignorar (opcional)
+# graficos/
